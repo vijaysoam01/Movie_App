@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <!-- Character encoding for proper text display -->
+    <meta charset="UTF-8" />
+
+    <!-- Makes your page responsive on mobile devices -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <!-- Title shown in browser tab -->
+    <title>Register</title>
+
+    <!-- Linking external CSS file for styling -->
+    <link rel="stylesheet" href="login-2.css" />
+  </head>
+
+  <body>
+    <!-- Main container for the register form -->
+    <div class="login-container">
+      <!-- Page heading -->
+      <h1>Register</h1>
+
+      <!-- Form for user registration -->
+      <form id="register-form">
+        <!-- Name input field -->
+        <div class="form-group">
+          <label for="name">Name:</label>
+          <!-- Input box where user types name -->
+          <input type="text" placeholder="Name" name="name" id="name" />
+        </div>
+
+        <!-- Email input field -->
+        <div class="form-group">
+          <label for="email">Email:</label>
+          <!-- Email type ensures valid email format -->
+          <input type="email" placeholder="Email" name="email" id="email" />
+        </div>
+
+        <!-- Password input field -->
+        <div class="form-group">
+          <label for="password">Password:</label>
+          <!-- Password type hides characters -->
+          <input
+            type="password"
+            placeholder="Password"
+            name="password"
+            id="password"
+          />
+        </div>
+
+        <!-- Submit button to send form data -->
+        <button type="submit">Register</button>
+      </form>
+
+      <!-- Link to login page if user already has account -->
+      <p>
+        Already have an account ?
+        <a href="login-1.html">Login here</a>
+      </p>
+    </div>
+
+    <!-- Linking JavaScript file for form functionality -->
+    <script src="register-2.js"></script>
+  </body>
+</html>

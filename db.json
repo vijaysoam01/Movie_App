@@ -1,0 +1,204 @@
+{
+  "movies": [
+    {
+      "id": "1",
+      "title": "Mission Impossible – The Final Reckoning",
+      "poster": "https://media5.bollywoodhungama.in/wp-content/uploads/2025/04/Mission-Impossible-%E2%80%93-The-Final-Reckoning.jpg",
+      "Category": "Action",
+      "rating": 9,
+      "year": 2025
+    },
+    {
+      "id": "2",
+      "title": "The Dark Knight Returns",
+      "poster": "https://upload.wikimedia.org/wikipedia/en/e/e9/Batman_The_Dark_Knight_Returns_%28film%29.jpg",
+      "Category": "Action",
+      "rating": 9.5,
+      "year": 2024
+    },
+    {
+      "id": "3",
+      "title": "Avatar: The Way of Water",
+      "poster": "https://m.media-amazon.com/images/S/pv-target-images/f0535dd61f56bddd6ee7f3bfb765645e45d78f373418ae37ee5103cf6eebbff0.jpg",
+      "Category": "Sci-Fi",
+      "rating": 8.8,
+      "year": 2023
+    },
+    {
+      "id": "4",
+      "title": "Inception",
+      "poster": "https://m.media-amazon.com/images/M/MV5BZjhkNjM0ZTMtNGM5MC00ZTQ3LTk3YmYtZTkzYzdiNWE0ZTA2XkEyXkFqcGc@._V1_.jpg",
+      "Category": "Sci-Fi",
+      "rating": 9.2,
+      "year": 2010
+    },
+    {
+      "id": "5",
+      "title": "Oppenheimer",
+      "poster": "https://upload.wikimedia.org/wikipedia/en/4/4a/Oppenheimer_%28film%29.jpg",
+      "Category": "Drama",
+      "rating": 9.1,
+      "year": 2023
+    },
+    {
+      "id": "6",
+      "title": "Barbie",
+      "poster": "https://i.pinimg.com/736x/ba/99/5e/ba995e7dd1b86651ac5ece64cefb521a.jpg",
+      "Category": "Comedy",
+      "rating": 7.8,
+      "year": 2023
+    },
+    {
+      "id": "7",
+      "title": "Dune: Part Two",
+      "poster": "https://upload.wikimedia.org/wikipedia/en/5/52/Dune_Part_Two_poster.jpeg",
+      "Category": "Sci-Fi",
+      "rating": 9,
+      "year": 2024
+    },
+    {
+      "id": "8",
+      "title": "John Wick: Chapter 4",
+      "poster": "https://upload.wikimedia.org/wikipedia/en/d/d0/John_Wick_-_Chapter_4_promotional_poster.jpg",
+      "Category": "Action",
+      "rating": 8.9,
+      "year": 2023
+    },
+    {
+      "id": "9",
+      "title": "Spider-Man: Across the Spider-Verse",
+      "poster": "https://upload.wikimedia.org/wikipedia/en/b/b4/Spider-Man-_Across_the_Spider-Verse_poster.jpg",
+      "Category": "Animation",
+      "rating": 9.4,
+      "year": 2023
+    },
+    {
+      "id": "10",
+      "title": "The Batman",
+      "poster": "https://upload.wikimedia.org/wikipedia/en/f/ff/The_Batman_%28film%29_poster.jpg",
+      "Category": "Action",
+      "rating": 8.7,
+      "year": 2022
+    },
+    {
+      "id": "11",
+      "title": "Tenet",
+      "poster": "https://upload.wikimedia.org/wikipedia/en/1/14/Tenet_movie_poster.jpg",
+      "Category": "Thriller",
+      "rating": 8.2,
+      "year": 2020
+    },
+    {
+      "id": "12",
+      "title": "Interstellar",
+      "poster": "https://upload.wikimedia.org/wikipedia/en/b/bc/Interstellar_film_poster.jpg",
+      "Category": "Sci-Fi",
+      "rating": 9.3,
+      "year": 2014
+    },
+    {
+      "id": "13",
+      "title": "Joker",
+      "poster": "https://upload.wikimedia.org/wikipedia/en/e/e1/Joker_%282019_film%29_poster.jpg",
+      "Category": "Drama",
+      "rating": 8.9,
+      "year": 2019
+    },
+    {
+      "id": "14",
+      "title": "Guardians of the Galaxy Vol. 3",
+      "poster": "https://upload.wikimedia.org/wikipedia/en/7/74/Guardians_of_the_Galaxy_Vol._3_poster.jpg",
+      "Category": "Adventure",
+      "rating": 8.6,
+      "year": 2023
+    },
+    {
+      "id": "15",
+      "title": "Black Panther: Wakanda Forever",
+      "poster": "https://upload.wikimedia.org/wikipedia/en/3/3b/Black_Panther_Wakanda_Forever_poster.jpg",
+      "Category": "Action",
+      "rating": 8,
+      "year": 2022
+    }
+  ],
+  "cart": [
+    {
+      "id": "gEvk7E6ZrTo",
+      "title": "Mission Impossible – The Final Reckoning",
+      "poster": "https://media5.bollywoodhungama.in/wp-content/uploads/2025/04/Mission-Impossible-%E2%80%93-The-Final-Reckoning.jpg",
+      "Category": "Action",
+      "rating": 9,
+      "year": 2025
+    },
+    {
+      "id": "eYwCZR3OM5M",
+      "title": "Avatar: The Way of Water",
+      "poster": "https://m.media-amazon.com/images/S/pv-target-images/f0535dd61f56bddd6ee7f3bfb765645e45d78f373418ae37ee5103cf6eebbff0.jpg",
+      "Category": "Sci-Fi",
+      "rating": 8.8,
+      "year": 2023
+    },
+    {
+      "id": "T5cGZaqO828",
+      "title": "Inception",
+      "poster": "https://m.media-amazon.com/images/M/MV5BZjhkNjM0ZTMtNGM5MC00ZTQ3LTk3YmYtZTkzYzdiNWE0ZTA2XkEyXkFqcGc@._V1_.jpg",
+      "Category": "Sci-Fi",
+      "rating": 9.2,
+      "year": 2010
+    },
+    {
+      "id": "ZYPvSOOlYZM",
+      "title": "John Wick: Chapter 4",
+      "poster": "https://upload.wikimedia.org/wikipedia/en/d/d0/John_Wick_-_Chapter_4_promotional_poster.jpg",
+      "Category": "Action",
+      "rating": 8.9,
+      "year": 2023
+    }
+  ],
+  "favourites": [],
+  "users": [
+    {
+      "id": "da30",
+      "name": "ABHISEK KUMAR",
+      "email": "kumarabhisek753@gmail.com",
+      "password": "123456"
+    },
+    {
+      "id": "328c",
+      "name": "Muskan",
+      "email": "muskan@gmail.com",
+      "password": "123456"
+    },
+    {
+      "id": "67b6",
+      "name": "Komal",
+      "email": "komal@gmail.com",
+      "password": "123456"
+    },
+    {
+      "name": "Vijay Soam",
+      "email": "soamvijay7@gmail.com",
+      "password": "12345",
+      "id": "Vc6xvDvamag"
+    },
+    {
+      "name": "Vijay ",
+      "email": "soamijay7@gmail.com",
+      "password": "12345789",
+      "id": "xaTaXoxHrDI"
+    },
+    {
+      "name": "Vijay SOM",
+      "email": "soamvijay7@gmail.com",
+      "password": "12345",
+      "id": "zYinyHy69Ag"
+    },
+    {
+      "name": "rohan",
+      "email": "soamrohan@gmail.com",
+      "password": "12345",
+      "id": "9EeWD9RC3wI"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}

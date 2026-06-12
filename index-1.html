@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Movie App</title>
+    <link rel="stylesheet" href="./index-2.css" />
+  </head>
+  <body>
+    <nav class="navbar">
+      <div class="nav-logo">
+        <h1>🎥Movies</h1>
+      </div>
+      <div class="search-bar">
+        <input type="text" id="search-input" placeholder="search-movies" />
+      </div>
+      <div class="nav-button">
+        <a href="./Favourite/favourite.html"
+          ><button class="btn-favourite nav-btn">Favourite</button></a
+        >
+        <a href="./cart/cart.html"
+          ><button class="nav-btn btn-cart">Cart</button></a
+        >
+      </div>
+      <div id="auth-section">
+        <a href="./Authentication/login-1.html"
+          ><button class="nav-btn btn-login">login</button></a
+        >
+      </div>
+    </nav>
+
+
+    <!-- carousal section -->
+    <section class="carousal-section" id="home">
+      <div class="carousal-container" id="carousal-container">
+        <button class="prev carousal-btn">Prev</button>
+        <button class="carousal-btn next">Next</button>
+      </div>
+    </section>
+
+
+
+    <section class="movies-section">
+      <div class="container">
+        <h2>All Movies</h2>
+        <div id="movies-container"></div>
+      </div>
+    </section>
+    <script src="./index-3.js"></script>
+  </body>
+</html>
